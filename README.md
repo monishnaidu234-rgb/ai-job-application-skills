@@ -10,27 +10,26 @@ Claude Skills, and adaptable to ChatGPT Custom GPTs or Gemini Gems.
 - **job-fit-flag-analyzer/** — screens a job description for red flags and dealbreakers before you invest time
 - **cv-tailoring-engine/** — rewrites your CV against a specific job description
 - **cover-letter-writer/** — writes a tailored, non-generic-sounding cover letter
-- **application-qa-assistant/** — answers open-text application questions in your own voice
+- **application-qa-assistant/** — answers open-text application questions and prepares interview answers in your own voice
 
 ## Setup
 
-Each skill needs your own profile filled in before it can do anything useful. Copy
+Each skill needs your own profile before it can do anything useful. Copy
 `references/PROFILE_TEMPLATE.md` from any of the folders above, and either:
 
 1. Paste it into a new conversation with the AI assistant and answer its questions, or
-2. Fill it in yourself first, then upload it alongside the skill.
+2. Fill it in yourself first, then save it as `references/profile.md` next to the skill.
 
-None of these skills come with anyone's personal data pre-filled — the template is
-blank by design.
+None of these skills come with anyone's personal data pre-filled. The template is blank
+by design. Every skill reads `references/profile.md`, so keep that file name.
 
 ## Using with Claude
 
-Upload the whole folder (containing `SKILL.md` and a `references/` folder) as a Skill
-in Claude's settings.
+Zip the skill folder (it contains `SKILL.md` and a `references/` folder) and upload it as
+a Skill in Claude's settings.
 
 ## Using with ChatGPT or Gemini
 
-Use the files in `other-ai-versions/` — paste the `_INSTRUCTIONS.md` content into the
-Instructions field when building a Custom GPT or Gem, and upload the matching
-`PROFILE_TEMPLATE` (and, for the compiled version, `_FULL_REFERENCE.md`) as a Knowledge
-file.
+Versions for ChatGPT Custom GPTs and Gemini Gems are planned, not included yet. The
+`SKILL.md` text can be pasted into a Custom GPT's instructions as a starting point, with
+the profile template uploaded as a Knowledge file, but it is untested there.
